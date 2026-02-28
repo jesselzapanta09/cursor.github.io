@@ -1,0 +1,1 @@
+MSIT 114 Activity 07 - CSS cursor property in jQuery
